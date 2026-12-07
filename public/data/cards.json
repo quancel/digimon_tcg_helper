@@ -12617,7 +12617,7 @@
     "id": "Q1159",
     "date": "Jun. 19, 2026",
     "q": "If this card digivolves from a Tamer that was played this turn, can it attack in the same turn?",
-    "a": "No, it can't. Even if a card digivolves from a card that was placed on the field in the same turn, it can't attack during that turn. It can only attack in the turns after it's played."
+    "a": "No, it can't. You can't attack with a Digimon that digivolved from a card that was played to the field that turn. It can only attack after the turn it was played."
    },
    {
     "id": "Q1160",
@@ -12734,7 +12734,7 @@
     "id": "Q1166",
     "date": "Jun. 19, 2026",
     "q": "If this card digivolves from a Tamer that was played this turn, can it attack in the same turn?",
-    "a": "No, it can't. Even if a card digivolves from a card that was placed on the field in the same turn, it can't attack during that turn. It can only attack in the turns after it's played."
+    "a": "No, it can't. You can't attack with a Digimon that digivolved from a card that was played to the field that turn. It can only attack after the turn it was played."
    },
    {
     "id": "Q1167",
@@ -13241,7 +13241,7 @@
     "id": "Q1183",
     "date": "Jun. 19, 2026",
     "q": "If this card digivolves from a Tamer that was played this turn, can it attack in the same turn?",
-    "a": "No, it can't. Even if a card digivolves from a card that was placed on the field in the same turn, it can't attack during that turn. It can only attack in the turns after it's played."
+    "a": "No, it can't. You can't attack with a Digimon that digivolved from a card that was played to the field that turn. It can only attack after the turn it was played."
    },
    {
     "id": "Q1184",
@@ -13353,7 +13353,7 @@
     "id": "Q1190",
     "date": "Jun. 19, 2026",
     "q": "If this card digivolves from a Tamer that was played this turn, can it attack in the same turn?",
-    "a": "No, it can't. Even if a card digivolves from a card that was placed on the field in the same turn, it can't attack during that turn. It can only attack in the turns after it's played."
+    "a": "No, it can't. You can't attack with a Digimon that digivolved from a card that was played to the field that turn. It can only attack after the turn it was played."
    },
    {
     "id": "Q1191",
@@ -23679,7 +23679,7 @@
     "id": "Q6919",
     "date": "Jun. 19, 2026",
     "q": "If this card digivolves from a Tamer that was played this turn, can it attack in the same turn?",
-    "a": "No, it can't. Even if a card digivolves from a card that was placed on the field in the same turn, it can't attack during that turn. It can only attack in the turns after it's played."
+    "a": "No, it can't. You can't attack with a Digimon that digivolved from a card that was played to the field that turn. It can only attack after the turn it was played."
    },
    {
     "id": "Q6920",
@@ -33469,6 +33469,12 @@
   "released": true,
   "imageUrl": "https://world.digimoncard.com/images/cardlist/card/ST26-04.png?261113",
   "rulings": [
+   {
+    "id": "Q7577",
+    "date": "Dec. 4, 2026",
+    "q": "My opponent has Digimon with digivolution cards, and Digimon with no digivolution cards. If I choose one of my opponent’s Digimon with no digivolution cards for this card’s inherited effect and fail to trash any digivolution cards, does it meet the “If this effect didn’t trash” condition?",
+    "a": "Yes, it does. The condition “If this effect didn’t trash” can also be met if you choose one of your opponent’s Digimon with digivolution cards that isn’t affected by effects that trash them."
+   },
    {
     "id": "Q7578",
     "date": "Nov. 20, 2026",
